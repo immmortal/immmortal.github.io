@@ -1,8 +1,8 @@
 {
   "name" : "source",
   "fileExtension" : ".md",
-  "autoUploadInsertedImageKey" : "Qiniu-https:\/\/upload-z1.qiniup.com",
-  "autoUploadInsertedImage" : false,
+  "autoUploadInsertedImageKey" : "Immmortal-https:\/\/Immmortal.imgur.com\/",
+  "autoUploadInsertedImage" : true,
   "folderType" : 11,
   "mediaFloder" : "images",
   "orderBy" : 0,
