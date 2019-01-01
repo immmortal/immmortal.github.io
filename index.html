@@ -346,6 +346,231 @@
   
   
   <div class="post-block">
+    <link itemprop="mainEntityOfPage" href="https://immmortal.github.io/2019/01/02/Hexo/"/>
+
+    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
+      <meta itemprop="name" content="Immmortal"/>
+      <meta itemprop="description" content=""/>
+      <meta itemprop="image" content="/images/avatar.jpg"/>
+    </span>
+
+    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
+      <meta itemprop="name" content="Immmortal's Blog"/>
+    </span>
+
+    
+      <header class="post-header">
+
+        
+        
+          <h1 class="post-title" itemprop="name headline">
+                
+                
+                <a href="/2019/01/02/Hexo/" class="post-title-link" itemprop="url">Hexo & Next & GitHub Page 搭建笔记</a>
+              
+            
+          </h1>
+        
+
+        <div class="post-meta">
+          <span class="post-time">
+
+            
+            
+            
+
+            
+              <span class="post-meta-item-icon">
+                <i class="fa fa-calendar-o"></i>
+              </span>
+              
+                <span class="post-meta-item-text">Posted on</span>
+              
+
+              
+                
+              
+
+              <time title="Created: 2019-01-02 01:43:57 / Modified: 02:10:10" itemprop="dateCreated datePublished" datetime="2019-01-02T01:43:57+08:00">2019-01-02</time>
+            
+
+            
+              
+
+              
+            
+          </span>
+
+          
+            <span class="post-category" >
+            
+              <span class="post-meta-divider">|</span>
+            
+              <span class="post-meta-item-icon">
+                <i class="fa fa-folder-o"></i>
+              </span>
+              
+                <span class="post-meta-item-text">In</span>
+              
+              
+                <span itemprop="about" itemscope itemtype="http://schema.org/Thing"><a href="/categories/Hexo/" itemprop="url" rel="index"><span itemprop="name">Hexo</span></a></span>
+
+                
+                
+              
+            </span>
+          
+
+          
+            
+              <span class="post-comments-count">
+                <span class="post-meta-divider">|</span>
+                <span class="post-meta-item-icon">
+                  <i class="fa fa-comment-o"></i>
+                </span>
+                <a href="/2019/01/02/Hexo/#comments" itemprop="discussionUrl">
+                
+                  <span class="post-comments-count disqus-comment-count"
+                        data-disqus-identifier="2019/01/02/Hexo/" itemprop="commentCount"></span>
+                </a>
+              </span>
+            
+          
+
+          
+          
+
+          
+
+          
+            <div class="post-symbolscount">
+              
+
+              
+                <span class="post-meta-item-icon">
+                  <i class="fa fa-file-word-o"></i>
+                </span>
+                
+                  <span class="post-meta-item-text">Symbols count in article: </span>
+                
+                <span title="Symbols count in article">689</span>
+              
+
+              
+                <span class="post-meta-divider">|</span>
+              
+
+              
+                <span class="post-meta-item-icon">
+                  <i class="fa fa-clock-o"></i>
+                </span>
+                
+                  <span class="post-meta-item-text">Reading time &asymp;</span>
+                
+                <span title="Reading time">1 mins.</span>
+              
+            </div>
+          
+
+          
+
+        </div>
+      </header>
+    
+
+    
+    
+    
+    <div class="post-body" itemprop="articleBody">
+
+      
+      
+
+      
+        
+          
+            <p>折腾个人主页花了一段时间，下面分享一些自己的笔记。</p>
+<h2 id="概念和定义"><a href="#概念和定义" class="headerlink" title="概念和定义"></a>概念和定义</h2><p>Hexo: 一种静态博客<br>Next: Hexo 的一种主题<br>GitHub Page: 托管在 GitHub 上的个人网页</p>
+<h2 id="可参考的教程"><a href="#可参考的教程" class="headerlink" title="可参考的教程"></a>可参考的教程</h2><ol>
+<li><p>Hexo 官方 Docs: <a href="https://hexo.io/docs/" target="_blank" rel="noopener">Documentation | Hexo</a><br>在这里你能找到关于 Hexo 的几乎所有问题的标准答案（英文）</p>
+</li>
+<li><p>Next 官方 Docs <a href="https://theme-next.org/docs/" target="_blank" rel="noopener">Documentation | NexT</a><br>在这里你能找到关于 Next 的几乎所有问题的标准答案（英文）</p>
+</li>
+</ol>
+<p>以下内容均有可能因版本更新而不再适用。</p>
+<ol start="3">
+<li><p><a href="https://www.jianshu.com/p/9f0e90cc32c2" target="_blank" rel="noopener">Hexo-NexT配置超炫网页效果 - 简书</a></p>
+</li>
+<li><p><a href="https://reuixiy.github.io/technology/computer/computer-aided-art/2017/06/09/hexo-next-optimization.html#fn:2" target="_blank" rel="noopener">打造个性超赞博客Hexo+NexT+GitHubPages的超深度优化 | reuixiy</a></p>
+</li>
+<li><p><a href="http://madaimeng.com/tags/Hexo/" target="_blank" rel="noopener">Hexo | 马呆萌</a></p>
+</li>
+</ol>
+<h2 id="一些本人使用的小技巧"><a href="#一些本人使用的小技巧" class="headerlink" title="一些本人使用的小技巧"></a>一些本人使用的小技巧</h2><ol>
+<li>MacOS 下使用 Alfred 的 Workflow 可以快速创建新文章并打开 MarkDown 写作软件，或是写完文章后自动部署（上传文章）</li>
+<li>我选择 MWeb 作为我的 MarkDown 写作软件，原因是它可以自动上传图片到图床</li>
+<li>我选择 Imgur 作为我的图床，原因是免费&amp;稳定&amp;无限量&amp;MWeb支持自动上传。用七牛云作为图床已经是过去时了，现在七牛云需要绑定自己经过备案的域名作为 CDN 加速域名</li>
+<li>使用 VSCode + Git 来修改网站+版本控制</li>
+</ol>
+<h2 id="一些本人遇到的坑"><a href="#一些本人遇到的坑" class="headerlink" title="一些本人遇到的坑"></a>一些本人遇到的坑</h2><ol>
+<li>七牛云回收临时域名导致图片失效<br>图片不多，但是域名被回收了之后登录七牛云也没法下载，最后使用官方的 <code>qrsctl</code> 命令行工具一张张下载回本地。批量下载的方法应该也有，但我没找。</li>
+</ol>
+
+          
+        
+      
+    </div>
+
+    
+
+    
+    
+    
+
+    
+
+    
+      
+    
+    
+
+    
+
+    <footer class="post-footer">
+      
+
+      
+
+      
+
+      
+      
+        <div class="post-eof"></div>
+      
+    </footer>
+  </div>
+  
+  
+  
+  </article>
+
+
+    
+      
+
+  
+
+  
+  
+  
+
+  
+
+  <article class="post post-type-normal" itemscope itemtype="http://schema.org/Article">
+  
+  
+  
+  <div class="post-block">
     <link itemprop="mainEntityOfPage" href="https://immmortal.github.io/2018/12/18/CGI-Project-2/"/>
 
     <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
@@ -408,7 +633,7 @@
                 
                   <span class="post-meta-item-text">Edited on</span>
                 
-                <time title="Modified: 2019-01-02 01:42:13" itemprop="dateModified" datetime="2019-01-02T01:42:13+08:00">2019-01-02</time>
+                <time title="Modified: 2019-01-02 01:47:40" itemprop="dateModified" datetime="2019-01-02T01:47:40+08:00">2019-01-02</time>
               
             
           </span>
@@ -432,7 +657,7 @@
                   , 
                 
               
-                <span itemprop="about" itemscope itemtype="http://schema.org/Thing"><a href="/categories/Course/CG-Course/" itemprop="url" rel="index"><span itemprop="name">CG Course</span></a></span>
+                <span itemprop="about" itemscope itemtype="http://schema.org/Thing"><a href="/categories/Course/CGI-Course/" itemprop="url" rel="index"><span itemprop="name">CGI Course</span></a></span>
 
                 
                 
@@ -633,7 +858,7 @@
                 
                   <span class="post-meta-item-text">Edited on</span>
                 
-                <time title="Modified: 2019-01-02 01:41:45" itemprop="dateModified" datetime="2019-01-02T01:41:45+08:00">2019-01-02</time>
+                <time title="Modified: 2019-01-02 01:47:40" itemprop="dateModified" datetime="2019-01-02T01:47:40+08:00">2019-01-02</time>
               
             
           </span>
@@ -657,7 +882,7 @@
                   , 
                 
               
-                <span itemprop="about" itemscope itemtype="http://schema.org/Thing"><a href="/categories/Course/CG-Course/" itemprop="url" rel="index"><span itemprop="name">CG Course</span></a></span>
+                <span itemprop="about" itemscope itemtype="http://schema.org/Thing"><a href="/categories/Course/CGI-Course/" itemprop="url" rel="index"><span itemprop="name">CGI Course</span></a></span>
 
                 
                 
@@ -858,7 +1083,7 @@
                 
                   <span class="post-meta-item-text">Edited on</span>
                 
-                <time title="Modified: 2019-01-02 01:42:09" itemprop="dateModified" datetime="2019-01-02T01:42:09+08:00">2019-01-02</time>
+                <time title="Modified: 2019-01-02 02:11:11" itemprop="dateModified" datetime="2019-01-02T02:11:11+08:00">2019-01-02</time>
               
             
           </span>
@@ -882,7 +1107,7 @@
                   , 
                 
               
-                <span itemprop="about" itemscope itemtype="http://schema.org/Thing"><a href="/categories/Course/CG-Course/" itemprop="url" rel="index"><span itemprop="name">CG Course</span></a></span>
+                <span itemprop="about" itemscope itemtype="http://schema.org/Thing"><a href="/categories/Course/CGI-Course/" itemprop="url" rel="index"><span itemprop="name">CGI Course</span></a></span>
 
                 
                 
@@ -922,7 +1147,7 @@
                 
                   <span class="post-meta-item-text">Symbols count in article: </span>
                 
-                <span title="Symbols count in article">724</span>
+                <span title="Symbols count in article">894</span>
               
 
               
@@ -1053,7 +1278,7 @@
                 
                   <a href="/archives/">
                 
-                    <span class="site-state-item-count">3</span>
+                    <span class="site-state-item-count">4</span>
                     <span class="site-state-item-name">posts</span>
                   </a>
                 </div>
@@ -1070,7 +1295,9 @@
                     
                       
                     
-                    <span class="site-state-item-count">2</span>
+                      
+                    
+                    <span class="site-state-item-count">3</span>
                     <span class="site-state-item-name">categories</span>
                   </a>
                 </div>
@@ -1093,7 +1320,13 @@
                     
                       
                     
-                    <span class="site-state-item-count">2</span>
+                      
+                    
+                      
+                    
+                      
+                    
+                    <span class="site-state-item-count">5</span>
                     <span class="site-state-item-name">tags</span>
                   </a>
                 </div>
