@@ -1,0 +1,1014 @@
+<!DOCTYPE html>
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+
+<html class="theme-next mist use-motion" lang="zh-Hans">
+<head>
+  <meta charset="UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=2"/>
+<meta name="theme-color" content="#222"/>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<link rel="stylesheet" href="/lib/font-awesome/css/font-awesome.min.css?v=4.6.2"/>
+
+<link rel="stylesheet" href="/css/main.css?v=6.7.0"/>
+
+
+  <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon-next.png?v=6.7.0">
+
+
+  <link rel="icon" type="image/png" sizes="32x32" href="/images/Favicon-32x32.png?v=6.7.0">
+
+
+  <link rel="icon" type="image/png" sizes="16x16" href="/images/Favicon-16x16.png?v=6.7.0">
+
+
+  <link rel="mask-icon" href="/images/logo.svg?v=6.7.0" color="#222">
+
+
+
+
+
+
+
+<script id="hexo.configurations">
+  var NexT = window.NexT || {};
+  var CONFIG = {
+    root: '/',
+    scheme: 'Mist',
+    version: '6.7.0',
+    sidebar: {"position":"right","display":"post","offset":12,"b2t":false,"scrollpercent":false,"onmobile":false},
+    fancybox: false,
+    fastclick: false,
+    lazyload: false,
+    tabs: true,
+    motion: {"enable":true,"async":false,"transition":{"post_block":"fadeIn","post_header":"slideDownIn","post_body":"slideDownIn","coll_header":"slideLeftIn","sidebar":"slideUpIn"}},
+    algolia: {
+      applicationID: '',
+      apiKey: '',
+      indexName: '',
+      hits: {"per_page":10},
+      labels: {"input_placeholder":"Search for Posts","hits_empty":"We didn't find any results for the search: ${query}","hits_stats":"${hits} results found in ${time} ms"}
+    }
+  };
+</script>
+
+
+  
+
+
+
+
+  <meta name="description" content="动态可视化学号：1600017750 姓名：叶子博 日期：20190123 说明：文中案例均为动图，PDF或其他格式可能无法查看，请移步html格式或在网站上查看。 作为一种信息呈现的方式，可视化在人类历史中扮演着重要的角色。在过去，由于纸质载体的限制，可视化多以静态图片的方式展现在读者眼前。然而近年来，由于电视、计算机和互联网的蓬勃发展以及智能手机等设备的发明，人们获取信息的途径不再局限于报纸、">
+<meta name="keywords" content="Course,Visualization">
+<meta property="og:type" content="article">
+<meta property="og:title" content="动态可视化">
+<meta property="og:url" content="https://immmortal.github.io/2019/01/23/动态可视化/index.html">
+<meta property="og:site_name" content="Immmortal&#39;s Blog">
+<meta property="og:description" content="动态可视化学号：1600017750 姓名：叶子博 日期：20190123 说明：文中案例均为动图，PDF或其他格式可能无法查看，请移步html格式或在网站上查看。 作为一种信息呈现的方式，可视化在人类历史中扮演着重要的角色。在过去，由于纸质载体的限制，可视化多以静态图片的方式展现在读者眼前。然而近年来，由于电视、计算机和互联网的蓬勃发展以及智能手机等设备的发明，人们获取信息的途径不再局限于报纸、">
+<meta property="og:locale" content="zh-Hans">
+<meta property="og:image" content="https://i.imgur.com/ClHy7SG.gif">
+<meta property="og:image" content="https://i.imgur.com/UAFBWpx.gif">
+<meta property="og:image" content="https://i.imgur.com/IhhGjp7.gif">
+<meta property="og:image" content="https://i.imgur.com/L4jfPKP.gif">
+<meta property="og:image" content="https://i.imgur.com/Vr5PM6q.gif">
+<meta property="og:updated_time" content="2019-01-22T20:24:34.742Z">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="动态可视化">
+<meta name="twitter:description" content="动态可视化学号：1600017750 姓名：叶子博 日期：20190123 说明：文中案例均为动图，PDF或其他格式可能无法查看，请移步html格式或在网站上查看。 作为一种信息呈现的方式，可视化在人类历史中扮演着重要的角色。在过去，由于纸质载体的限制，可视化多以静态图片的方式展现在读者眼前。然而近年来，由于电视、计算机和互联网的蓬勃发展以及智能手机等设备的发明，人们获取信息的途径不再局限于报纸、">
+<meta name="twitter:image" content="https://i.imgur.com/ClHy7SG.gif">
+
+
+
+
+
+
+  <link rel="canonical" href="https://immmortal.github.io/2019/01/23/动态可视化/"/>
+
+
+
+<script id="page.configurations">
+  CONFIG.page = {
+    sidebar: "",
+  };
+</script>
+
+  <title>动态可视化 | Immmortal's Blog</title>
+  
+
+
+
+
+
+
+  <script>
+    var _hmt = _hmt || [];
+    (function() {
+      var hm = document.createElement("script");
+      hm.src = "https://hm.baidu.com/hm.js?d1c5bb62879f43915577d9d632f569fc";
+      var s = document.getElementsByTagName("script")[0];
+      s.parentNode.insertBefore(hm, s);
+    })();
+  </script>
+
+
+
+
+
+
+
+  <noscript>
+  <style>
+  .use-motion .motion-element,
+  .use-motion .brand,
+  .use-motion .menu-item,
+  .sidebar-inner,
+  .use-motion .post-block,
+  .use-motion .pagination,
+  .use-motion .comments,
+  .use-motion .post-header,
+  .use-motion .post-body,
+  .use-motion .collection-title { opacity: initial; }
+
+  .use-motion .logo,
+  .use-motion .site-title,
+  .use-motion .site-subtitle {
+    opacity: initial;
+    top: initial;
+  }
+
+  .use-motion .logo-line-before i { left: initial; }
+  .use-motion .logo-line-after i { right: initial; }
+  </style>
+</noscript>
+
+</head>
+
+<body itemscope itemtype="http://schema.org/WebPage" lang="zh-Hans">
+
+  
+  
+    
+  
+
+  <div class="container sidebar-position-right page-post-detail">
+    <div class="headband"></div>
+
+    <header id="header" class="header" itemscope itemtype="http://schema.org/WPHeader">
+      <div class="header-inner"><div class="site-brand-wrapper">
+  <div class="site-meta">
+    
+
+    <div class="custom-logo-site-title">
+      <a href="/" class="brand" rel="start">
+        <span class="logo-line-before"><i></i></span>
+        <span class="site-title">Immmortal's Blog</span>
+        <span class="logo-line-after"><i></i></span>
+      </a>
+    </div>
+    
+    
+  </div>
+
+  <div class="site-nav-toggle">
+    <button aria-label="Toggle navigation bar">
+      <span class="btn-bar"></span>
+      <span class="btn-bar"></span>
+      <span class="btn-bar"></span>
+    </button>
+  </div>
+</div>
+
+
+
+<nav class="site-nav">
+  
+    <ul id="menu" class="menu">
+      
+        
+        
+        
+          
+          <li class="menu-item menu-item-home">
+
+    
+    
+    
+      
+    
+
+    
+
+    <a href="/" rel="section"><i class="menu-item-icon fa fa-fw fa-home"></i> <br/>Home</a>
+
+  </li>
+        
+        
+        
+          
+          <li class="menu-item menu-item-about">
+
+    
+    
+    
+      
+    
+
+    
+
+    <a href="/about/" rel="section"><i class="menu-item-icon fa fa-fw fa-user"></i> <br/>About</a>
+
+  </li>
+        
+        
+        
+          
+          <li class="menu-item menu-item-tags">
+
+    
+    
+    
+      
+    
+
+    
+
+    <a href="/tags/" rel="section"><i class="menu-item-icon fa fa-fw fa-tags"></i> <br/>Tags</a>
+
+  </li>
+        
+        
+        
+          
+          <li class="menu-item menu-item-categories">
+
+    
+    
+    
+      
+    
+
+    
+
+    <a href="/categories/" rel="section"><i class="menu-item-icon fa fa-fw fa-th"></i> <br/>Categories</a>
+
+  </li>
+        
+        
+        
+          
+          <li class="menu-item menu-item-archives">
+
+    
+    
+    
+      
+    
+
+    
+
+    <a href="/archives/" rel="section"><i class="menu-item-icon fa fa-fw fa-archive"></i> <br/>Archives</a>
+
+  </li>
+
+      
+      
+    </ul>
+  
+
+  
+    
+
+  
+
+  
+</nav>
+
+
+
+  
+
+
+
+</div>
+    </header>
+
+    
+
+
+    <main id="main" class="main">
+      <div class="main-inner">
+        <div class="content-wrap">
+          
+          <div id="content" class="content">
+            
+
+  <div id="posts" class="posts-expand">
+    
+
+  
+
+  
+  
+  
+
+  
+
+  <article class="post post-type-normal" itemscope itemtype="http://schema.org/Article">
+  
+  
+  
+  <div class="post-block">
+    <link itemprop="mainEntityOfPage" href="https://immmortal.github.io/2019/01/23/动态可视化/"/>
+
+    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
+      <meta itemprop="name" content="Immmortal"/>
+      <meta itemprop="description" content=""/>
+      <meta itemprop="image" content="/images/avatar.jpg"/>
+    </span>
+
+    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
+      <meta itemprop="name" content="Immmortal's Blog"/>
+    </span>
+
+    
+      <header class="post-header">
+
+        
+        
+          <h1 class="post-title" itemprop="name headline">动态可视化
+
+              
+            
+          </h1>
+        
+
+        <div class="post-meta">
+          <span class="post-time">
+
+            
+            
+            
+
+            
+              <span class="post-meta-item-icon">
+                <i class="fa fa-calendar-o"></i>
+              </span>
+              
+                <span class="post-meta-item-text">Posted on</span>
+              
+
+              
+                
+              
+
+              <time title="Created: 2019-01-23 04:09:46 / Modified: 04:24:34" itemprop="dateCreated datePublished" datetime="2019-01-23T04:09:46+08:00">2019-01-23</time>
+            
+
+            
+              
+
+              
+            
+          </span>
+
+          
+            <span class="post-category" >
+            
+              <span class="post-meta-divider">|</span>
+            
+              <span class="post-meta-item-icon">
+                <i class="fa fa-folder-o"></i>
+              </span>
+              
+                <span class="post-meta-item-text">In</span>
+              
+              
+                <span itemprop="about" itemscope itemtype="http://schema.org/Thing"><a href="/categories/Course/" itemprop="url" rel="index"><span itemprop="name">Course</span></a></span>
+
+                
+                
+                  , 
+                
+              
+                <span itemprop="about" itemscope itemtype="http://schema.org/Thing"><a href="/categories/Course/Visualization-Course/" itemprop="url" rel="index"><span itemprop="name">Visualization Course</span></a></span>
+
+                
+                
+              
+            </span>
+          
+
+          
+            
+              <span class="post-comments-count">
+                <span class="post-meta-divider">|</span>
+                <span class="post-meta-item-icon">
+                  <i class="fa fa-comment-o"></i>
+                </span>
+                <a href="/2019/01/23/动态可视化/#comments" itemprop="discussionUrl">
+                
+                  <span class="post-comments-count disqus-comment-count"
+                        data-disqus-identifier="2019/01/23/动态可视化/" itemprop="commentCount"></span>
+                </a>
+              </span>
+            
+          
+
+          
+          
+
+          
+            <span class="post-meta-divider">|</span>
+            <span class="post-meta-item-icon"
+            >
+            <i class="fa fa-eye"></i>
+             Views:  
+            <span class="busuanzi-value" id="busuanzi_value_page_pv" ></span>
+            </span>
+          
+
+          
+            <div class="post-symbolscount">
+              
+
+              
+                <span class="post-meta-item-icon">
+                  <i class="fa fa-file-word-o"></i>
+                </span>
+                
+                  <span class="post-meta-item-text">Symbols count in article: </span>
+                
+                <span title="Symbols count in article">1.5k</span>
+              
+
+              
+                <span class="post-meta-divider">|</span>
+              
+
+              
+                <span class="post-meta-item-icon">
+                  <i class="fa fa-clock-o"></i>
+                </span>
+                
+                  <span class="post-meta-item-text">Reading time &asymp;</span>
+                
+                <span title="Reading time">1 mins.</span>
+              
+            </div>
+          
+
+          
+
+        </div>
+      </header>
+    
+
+    
+    
+    
+    <div class="post-body" itemprop="articleBody">
+
+      
+      
+
+      
+        <h1 id="动态可视化"><a href="#动态可视化" class="headerlink" title="动态可视化"></a>动态可视化</h1><p>学号：1600017750</p>
+<p>姓名：叶子博</p>
+<p>日期：20190123</p>
+<p>说明：文中案例均为动图，PDF或其他格式可能无法查看，请移步html格式或在网站上查看。</p>
+<p>作为一种信息呈现的方式，可视化在人类历史中扮演着重要的角色。在过去，由于纸质载体的限制，可视化多以静态图片的方式展现在读者眼前。然而近年来，由于电视、计算机和互联网的蓬勃发展以及智能手机等设备的发明，人们获取信息的途径不再局限于报纸、杂志、图书等纸质载体，而是更多地向屏幕迁移。在新老载体的交替中，动态可视化应运而生，并成为了可视化领域中最引人注目的创新之一。</p>
+<p>顾名思义，动态可视化就是在原先可视化的基础上，由静态转为动态展示的一种可视化技术。这种技术因屏幕而生，也只能存在于屏幕上。这种技术的好处有很多，下面列举几点：</p>
+<ol>
+<li>增加了信息表达的维度：通过将静态转变为动态，动态可视化在原来的二维图像中加上了“时间”这一维度，从而增加了信息表达的维度，给予信息表达以时序上的灵活性。例如，在BiliBili这一国内视频网站上，一类以动态柱状图形式可视化数据的<a href="https://www.bilibili.com/video/av23006791" target="_blank" rel="noopener">视频</a>吸引了很多人的观看和讨论。这个案例中，将对柱状图的可视化被做成了视频，展现时序上的变化，这正是动态可视化的一大好处。</li>
+</ol>
+<p><img src="https://i.imgur.com/ClHy7SG.gif" alt="vis-bilibili"></p>
+<ol start="2">
+<li>动态的元素能更加引人注意。人类天生就对动态的事物更加敏感，动态可视化正可以利用这一点，将需要强调的信息以动态的形式展现，使观众能更快把握可视化中的重要信息。动态中包含的数据变动的时序信息，使得我们可以根据数据随时<br>间的变化更好的把握事物运动变化发展的规律。例如，汽车引擎的动态图：</li>
+</ol>
+<p><img src="https://i.imgur.com/UAFBWpx.gif" alt="engine2"><br><img src="https://i.imgur.com/IhhGjp7.gif" alt="engine3"></p>
+<p>   这两张动态图将汽车引擎的吸气-压缩-点火-排气的四冲程循环用一种十分简明的方式展现了出来。图片中的不动部分是引擎的基础结构，而图片中变动的部分则展现了引擎的工作原理。就像这样，动态可视化可以做到突出重点的同时让观众更好的把握事物运动变化发展的规律。</p>
+<ol start="3">
+<li>在变与不变中展现事物的性质。例如，<a href="http://hint.fm/wind/" target="_blank" rel="noopener">美国风图</a>这一可视化案例中，通过对气流的即时可视化，我们可以在图像变化的过程中气流的流向和速度等属性以一种十分直观的方式展现在观众眼前。</li>
+</ol>
+<p><img src="https://i.imgur.com/L4jfPKP.gif" alt="windmap"></p>
+<ol start="4">
+<li>便于叙事和情感的代入。动态可视化本身作为一种信息载体，也可以通过恰当的安排来表达观点。例如，<a href="https://guns.periscopic.com/?year=2013" target="_blank" rel="noopener">U.S. Gun Deaths in 2013</a>这一案例中，对枪杀伤亡的动态可视化展示本身就是对枪械暴力的无声控告。这种形式的故事叙述是强大而又客观的，也是静态可视<br>化图片无法达到的。</li>
+</ol>
+<p><img src="https://i.imgur.com/Vr5PM6q.gif" alt="vis-gun"></p>
+<p>动态可视化的好处还有很多，在此不再一一列举。但是，就算好处再多，如果无法方便地实现，这项技术也不会很好地普及。幸亏，由于JavaScript这一控制页面元素的编程语言的发明和HTML5标准的制定，在网页上动态展现信息变得十分容易实现，D3.js, Three.js这些JavaScript库的编写更是让这一过程更加方便。动态可视化势必成为未来一段时间的研究和应用热点。</p>
+<h3 id="参考文献"><a href="#参考文献" class="headerlink" title="参考文献"></a>参考文献</h3><ol>
+<li><a href="https://www.bilibili.com/video/av23006791" target="_blank" rel="noopener">【GDP可视化】5分钟看完中国崛起的全过程+历史进程的预测_哔哩哔哩 (゜-゜)つロ 干杯~-bilibili</a></li>
+<li><a href="https://zh.wikipedia.org/wiki/%E5%9B%9B%E5%86%B2%E7%A8%8B%E5%BE%AA%E7%8E%AF" target="_blank" rel="noopener">四冲程循环 - 维基百科，自由的百科全书</a></li>
+<li><a href="http://hint.fm/wind/" target="_blank" rel="noopener">Wind Map</a></li>
+<li><a href="https://guns.periscopic.com/?year=2013" target="_blank" rel="noopener">U.S. Gun Deaths in 2013</a></li>
+<li><a href="https://speakerdeck.com/herrstucki/animation-in-data-visualization?slide=16" target="_blank" rel="noopener">Animation in Data Visualization - Speaker Deck</a></li>
+<li><a href="http://vis.pku.edu.cn/blog/%e5%8a%a8%e6%80%81%e5%9b%be%e5%8f%af%e8%a7%86%e5%8c%96%e7%bb%bc%e8%bf%b0-the-state-of-the-art-in-visualizing-dynamic-graphs/" target="_blank" rel="noopener">动态图可视化综述 (The State of the Art in Visualizing Dynamic Graphs) | PKU Visualization Blog</a></li>
+</ol>
+
+      
+    </div>
+
+    
+
+    
+    
+    
+
+    
+
+    
+      
+    
+    
+
+    
+
+    <footer class="post-footer">
+      
+        <div class="post-tags">
+          
+            <a href="/tags/Course/" rel="tag"># Course</a>
+          
+            <a href="/tags/Visualization/" rel="tag"># Visualization</a>
+          
+        </div>
+      
+
+      
+      
+      
+
+      
+        <div class="post-nav">
+          <div class="post-nav-next post-nav-item">
+            
+              <a href="/2019/01/04/Steam-游戏购买终极指南-2019-年版/" rel="next" title="Steam 游戏购买终极指南 2019 年版">
+                <i class="fa fa-chevron-left"></i> Steam 游戏购买终极指南 2019 年版
+              </a>
+            
+          </div>
+
+          <span class="post-nav-divider"></span>
+
+          <div class="post-nav-prev post-nav-item">
+            
+          </div>
+        </div>
+      
+
+      
+      
+    </footer>
+  </div>
+  
+  
+  
+  </article>
+
+
+  </div>
+
+
+          </div>
+          
+
+  
+    <div class="comments" id="comments">
+      <div id="disqus_thread">
+        <noscript>Please enable JavaScript to view the comments powered by Disqus.</noscript>
+      </div>
+    </div>
+
+  
+
+
+
+        </div>
+        
+          
+  
+  <div class="sidebar-toggle">
+    <div class="sidebar-toggle-line-wrap">
+      <span class="sidebar-toggle-line sidebar-toggle-line-first"></span>
+      <span class="sidebar-toggle-line sidebar-toggle-line-middle"></span>
+      <span class="sidebar-toggle-line sidebar-toggle-line-last"></span>
+    </div>
+  </div>
+
+  <aside id="sidebar" class="sidebar">
+    
+    <div class="sidebar-inner">
+
+      
+
+      
+        <ul class="sidebar-nav motion-element">
+          <li class="sidebar-nav-toc sidebar-nav-active" data-target="post-toc-wrap">
+            Table of Contents
+          </li>
+          <li class="sidebar-nav-overview" data-target="site-overview-wrap">
+            Overview
+          </li>
+        </ul>
+      
+
+      <div class="site-overview-wrap sidebar-panel">
+        <div class="site-overview">
+          <div class="site-author motion-element" itemprop="author" itemscope itemtype="http://schema.org/Person">
+            
+              <img class="site-author-image" itemprop="image"
+                src="/images/avatar.jpg"
+                alt="Immmortal"/>
+            
+              <p class="site-author-name" itemprop="name">Immmortal</p>
+              <p class="site-description motion-element" itemprop="description"></p>
+          </div>
+
+          
+            <nav class="site-state motion-element">
+              
+                <div class="site-state-item site-state-posts">
+                
+                  <a href="/archives/">
+                
+                    <span class="site-state-item-count">6</span>
+                    <span class="site-state-item-name">posts</span>
+                  </a>
+                </div>
+              
+
+              
+                
+                
+                <div class="site-state-item site-state-categories">
+                  <a href="/categories/index.html">
+                    
+                    
+                      
+                    
+                      
+                    
+                      
+                    
+                      
+                    
+                      
+                    
+                      
+                    
+                    <span class="site-state-item-count">6</span>
+                    <span class="site-state-item-name">categories</span>
+                  </a>
+                </div>
+              
+
+              
+                
+                
+                <div class="site-state-item site-state-tags">
+                  <a href="/tags/index.html">
+                    
+                    
+                      
+                    
+                      
+                    
+                      
+                    
+                      
+                    
+                      
+                    
+                      
+                    
+                      
+                    
+                      
+                    
+                      
+                    
+                      
+                    
+                    <span class="site-state-item-count">8</span>
+                    <span class="site-state-item-name">tags</span>
+                  </a>
+                </div>
+              
+            </nav>
+          
+
+          
+
+          
+            <div class="links-of-author motion-element">
+              
+                <span class="links-of-author-item">
+                  
+                  
+                    
+                  
+                  
+                    
+                  
+                  <a href="https://github.com/immmortal" title="GitHub &rarr; https://github.com/immmortal" rel="noopener" target="_blank"><i class="fa fa-fw fa-github"></i>GitHub</a>
+                </span>
+              
+                <span class="links-of-author-item">
+                  
+                  
+                    
+                  
+                  
+                    
+                  
+                  <a href="mailto:leafye@pku.edu.cn" title="E-Mail &rarr; mailto:leafye@pku.edu.cn" rel="noopener" target="_blank"><i class="fa fa-fw fa-envelope"></i>E-Mail</a>
+                </span>
+              
+            </div>
+          
+
+          
+
+          
+          
+
+          
+            
+          
+          
+
+        </div>
+      </div>
+
+      
+      <!--noindex-->
+        <div class="post-toc-wrap motion-element sidebar-panel sidebar-panel-active">
+          <div class="post-toc">
+
+            
+            
+            
+            
+
+            
+              <div class="post-toc-content"><ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link" href="#动态可视化"><span class="nav-number">1.</span> <span class="nav-text">动态可视化</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#参考文献"><span class="nav-number">1.0.1.</span> <span class="nav-text">参考文献</span></a></li></ol></li></ol></li></ol></div>
+            
+
+          </div>
+        </div>
+      <!--/noindex-->
+      
+
+      
+
+    </div>
+  </aside>
+
+
+        
+      </div>
+    </main>
+
+    <footer id="footer" class="footer">
+      <div class="footer-inner">
+        <div class="copyright">&copy; <span itemprop="copyrightYear">2019</span>
+  <span class="with-love" id="animate">
+    <i class="fa fa-heart"></i>
+  </span>
+  <span class="author" itemprop="copyrightHolder">Immmortal</span>
+
+  
+
+  
+</div>
+
+
+
+
+
+
+
+
+
+        
+<div class="busuanzi-count">
+  <script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+
+  
+    <span class="site-uv" title="Total Visitors">
+      <i class="fa fa-user"></i>
+      <span class="busuanzi-value" id="busuanzi_value_site_uv"></span>
+    </span>
+  
+
+  
+    <span class="site-pv" title="Total Views">
+      <i class="fa fa-eye"></i>
+      <span class="busuanzi-value" id="busuanzi_value_site_pv"></span>
+    </span>
+  
+</div>
+
+
+
+
+
+
+
+
+
+        
+      </div>
+    </footer>
+
+    
+      <div class="back-to-top">
+        <i class="fa fa-arrow-up"></i>
+        
+      </div>
+    
+
+    
+
+    
+
+    
+  </div>
+
+  
+
+<script>
+  if (Object.prototype.toString.call(window.Promise) !== '[object Function]') {
+    window.Promise = null;
+  }
+</script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+  <script src="/lib/jquery/index.js?v=2.1.3"></script>
+
+  
+  <script src="/lib/velocity/velocity.min.js?v=1.2.1"></script>
+
+  
+  <script src="/lib/velocity/velocity.ui.min.js?v=1.2.1"></script>
+
+
+  
+
+
+  <script src="/js/src/utils.js?v=6.7.0"></script>
+
+  <script src="/js/src/motion.js?v=6.7.0"></script>
+
+
+
+  
+  
+
+  
+  <script src="/js/src/scrollspy.js?v=6.7.0"></script>
+<script src="/js/src/post-details.js?v=6.7.0"></script>
+
+
+
+  
+
+
+  <script src="/js/src/bootstrap.js?v=6.7.0"></script>
+
+
+
+  
+
+  
+    <script id="dsq-count-scr" src="https://immmortal-github-io.disqus.com/count.js" async></script>
+  
+
+  
+    <script>
+      var disqus_config = function () {
+        this.page.url = "https://immmortal.github.io/2019/01/23/动态可视化/";
+        this.page.identifier = "2019/01/23/动态可视化/";
+        this.page.title = '动态可视化';
+        };
+      function loadComments () {
+        var d = document, s = d.createElement('script');
+        s.src = 'https://immmortal-github-io.disqus.com/embed.js';
+        s.setAttribute('data-timestamp', '' + +new Date());
+        (d.head || d.body).appendChild(s);
+      }
+      
+        loadComments();
+      
+    </script>
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+</body>
+</html>
