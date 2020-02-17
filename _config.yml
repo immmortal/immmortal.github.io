@@ -232,7 +232,8 @@ theme_config:
   # External url should start with http:// or https://
   menu:
     home: / || home
-    about: /about/ || user
+    # about: /about/ || user
+    about: https://www.notion.so/Portfolio-0b058978ad814331beed06cb25083f2f || user
     tags: /tags/ || tags
     categories: /categories/ || th
     archives: /archives/ || archive
