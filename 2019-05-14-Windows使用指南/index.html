@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=2">
+<meta name="theme-color" content="#222">
+<meta name="generator" content="Hexo 4.2.0">
+  <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon-next.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32-next.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16-next.png">
+  <link rel="mask-icon" href="/images/logo.svg" color="#222">
+
+<link rel="stylesheet" href="/css/main.css">
+
+
+<link rel="stylesheet" href="/lib/font-awesome/css/font-awesome.min.css">
+
+<script id="hexo-configurations">
+    var NexT = window.NexT || {};
+    var CONFIG = {"hostname":"immmortal.github.io","root":"/","scheme":"Muse","version":"7.7.1","exturl":false,"sidebar":{"position":"left","display":"post","padding":18,"offset":12,"onmobile":false},"copycode":{"enable":false,"show_result":false,"style":null},"back2top":{"enable":true,"sidebar":false,"scrollpercent":false},"bookmark":{"enable":false,"color":"#222","save":"auto"},"fancybox":false,"mediumzoom":false,"lazyload":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"algolia":{"hits":{"per_page":10},"labels":{"input_placeholder":"Search for Posts","hits_empty":"We didn't find any results for the search: ${query}","hits_stats":"${hits} results found in ${time} ms"}},"localsearch":{"enable":false,"trigger":"auto","top_n_per_article":1,"unescape":false,"preload":false},"motion":{"enable":true,"async":false,"transition":{"post_block":"fadeIn","post_header":"slideDownIn","post_body":"slideDownIn","coll_header":"slideLeftIn","sidebar":"slideUpIn"}}};
+  </script>
+
+  <meta name="description" content="之前一时兴起，总结了一下Windows的使用经验，下面分享一下。有想到另外的什么会继续补充的，应该一直会更新吧。其实类似的主题还有macOS使用指南、Chrome使用指南等等，都是天坑。">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Windows使用指南">
+<meta property="og:url" content="https://immmortal.github.io/2019-05-14-Windows%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97/index.html">
+<meta property="og:site_name" content="Immmortal&#39;s Blog">
+<meta property="og:description" content="之前一时兴起，总结了一下Windows的使用经验，下面分享一下。有想到另外的什么会继续补充的，应该一直会更新吧。其实类似的主题还有macOS使用指南、Chrome使用指南等等，都是天坑。">
+<meta property="article:published_time" content="2019-05-14T14:25:10.000Z">
+<meta property="article:modified_time" content="2019-05-21T07:24:00.000Z">
+<meta property="article:author" content="Immmortal">
+<meta property="article:tag" content="Tutorial">
+<meta property="article:tag" content="中文">
+<meta property="article:tag" content="Tech">
+<meta name="twitter:card" content="summary">
+
+<link rel="canonical" href="https://immmortal.github.io/2019-05-14-Windows%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97/">
+
+
+<script id="page-configurations">
+  // https://hexo.io/docs/variables.html
+  CONFIG.page = {
+    sidebar: "",
+    isHome: false,
+    isPost: true
+  };
+</script>
+
+  <title>Windows使用指南 | Immmortal's Blog</title>
+  
+
+
+
+
+
+
+  <noscript>
+  <style>
+  .use-motion .brand,
+  .use-motion .menu-item,
+  .sidebar-inner,
+  .use-motion .post-block,
+  .use-motion .pagination,
+  .use-motion .comments,
+  .use-motion .post-header,
+  .use-motion .post-body,
+  .use-motion .collection-header { opacity: initial; }
+
+  .use-motion .site-title,
+  .use-motion .site-subtitle {
+    opacity: initial;
+    top: initial;
+  }
+
+  .use-motion .logo-line-before i { left: initial; }
+  .use-motion .logo-line-after i { right: initial; }
+  </style>
+</noscript>
+
+<link rel="alternate" href="/atom.xml" title="Immmortal's Blog" type="application/atom+xml">
+</head>
+
+<body itemscope itemtype="http://schema.org/WebPage">
+  <div class="container use-motion">
+    <div class="headband"></div>
+
+    <header class="header" itemscope itemtype="http://schema.org/WPHeader">
+      <div class="header-inner"><div class="site-brand-container">
+  <div class="site-nav-toggle">
+    <div class="toggle" aria-label="Toggle navigation bar">
+      <span class="toggle-line toggle-line-first"></span>
+      <span class="toggle-line toggle-line-middle"></span>
+      <span class="toggle-line toggle-line-last"></span>
+    </div>
+  </div>
+
+  <div class="site-meta">
+
+    <div>
+      <a href="/" class="brand" rel="start">
+        <span class="logo-line-before"><i></i></span>
+        <span class="site-title">Immmortal's Blog</span>
+        <span class="logo-line-after"><i></i></span>
+      </a>
+    </div>
+  </div>
+
+  <div class="site-nav-right"></div>
+</div>
+
+
+<nav class="site-nav">
+  
+  <ul id="menu" class="menu">
+        <li class="menu-item menu-item-home">
+
+    <a href="/" rel="section"><i class="fa fa-fw fa-home"></i>Home</a>
+
+  </li>
+        <li class="menu-item menu-item-archives">
+
+    <a href="/archives/" rel="section"><i class="fa fa-fw fa-archive"></i>Archives</a>
+
+  </li>
+  </ul>
+
+</nav>
+</div>
+    </header>
+
+    
+  <div class="back-to-top">
+    <i class="fa fa-arrow-up"></i>
+    <span>0%</span>
+  </div>
+
+
+    <main class="main">
+      <div class="main-inner">
+        <div class="content-wrap">
+          
+
+          <div class="content">
+            
+
+  <div class="posts-expand">
+      
+  
+  
+  <article itemscope itemtype="http://schema.org/Article" class="post-block " lang="zh-Hans">
+    <link itemprop="mainEntityOfPage" href="https://immmortal.github.io/2019-05-14-Windows%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97/">
+
+    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
+      <meta itemprop="image" content="/images/avatar.gif">
+      <meta itemprop="name" content="Immmortal">
+      <meta itemprop="description" content="">
+    </span>
+
+    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
+      <meta itemprop="name" content="Immmortal's Blog">
+    </span>
+      <header class="post-header">
+        <h1 class="post-title" itemprop="name headline">
+          Windows使用指南
+        </h1>
+
+        <div class="post-meta">
+            <span class="post-meta-item">
+              <span class="post-meta-item-icon">
+                <i class="fa fa-calendar-o"></i>
+              </span>
+              <span class="post-meta-item-text">Posted on</span>
+
+              <time title="Created: 2019-05-14 22:25:10" itemprop="dateCreated datePublished" datetime="2019-05-14T22:25:10+08:00">2019-05-14</time>
+            </span>
+              <span class="post-meta-item">
+                <span class="post-meta-item-icon">
+                  <i class="fa fa-calendar-check-o"></i>
+                </span>
+                <span class="post-meta-item-text">Edited on</span>
+                <time title="Modified: 2019-05-21 15:24:00" itemprop="dateModified" datetime="2019-05-21T15:24:00+08:00">2019-05-21</time>
+              </span>
+            <span class="post-meta-item">
+              <span class="post-meta-item-icon">
+                <i class="fa fa-folder-o"></i>
+              </span>
+              <span class="post-meta-item-text">In</span>
+                <span itemprop="about" itemscope itemtype="http://schema.org/Thing">
+                  <a href="/categories/Tutorial/" itemprop="url" rel="index">
+                    <span itemprop="name">Tutorial</span>
+                  </a>
+                </span>
+                  , 
+                <span itemprop="about" itemscope itemtype="http://schema.org/Thing">
+                  <a href="/categories/Tutorial/Tech/" itemprop="url" rel="index">
+                    <span itemprop="name">Tech</span>
+                  </a>
+                </span>
+            </span>
+
+          <br>
+            <span class="post-meta-item" title="Symbols count in article">
+              <span class="post-meta-item-icon">
+                <i class="fa fa-file-word-o"></i>
+              </span>
+                <span class="post-meta-item-text">Symbols count in article: </span>
+              <span>1.7k</span>
+            </span>
+            <span class="post-meta-item" title="Reading time">
+              <span class="post-meta-item-icon">
+                <i class="fa fa-clock-o"></i>
+              </span>
+                <span class="post-meta-item-text">Reading time &asymp;</span>
+              <span>2 mins.</span>
+            </span>
+
+        </div>
+      </header>
+
+    
+    
+    
+    <div class="post-body" itemprop="articleBody">
+
+      
+        <p>之前一时兴起，总结了一下Windows的使用经验，下面分享一下。<br>有想到另外的什么会继续补充的，应该一直会更新吧。<br>其实类似的主题还有macOS使用指南、Chrome使用指南等等，都是天坑。</p>
+<a id="more"></a>
+
+<h2 id="安装"><a href="#安装" class="headerlink" title="安装"></a>安装</h2><p><code>2019 LTSC</code> 是一个稳定易用的Windows版本，不会有普通版本的广告、Cortana等烦人的东西，推荐使用。</p>
+<h3 id="应用商店的安装"><a href="#应用商店的安装" class="headerlink" title="应用商店的安装"></a>应用商店的安装</h3><p>但是，<code>2019 LTSC</code> 这个版本没有应用商店，有时候你又需要从上面下载安装一些<code>UWP</code>软件，那么你就需要额外安装它。具体教程可以看<a href="https://moeclub.org/2018/11/26/697/?spm=92.9" target="_blank" rel="noopener">[工具] 在 Windows10 LTSC (2019,1809) 上安装 Windows Store / 应用商店 | 萌咖</a></p>
+<h2 id="激活"><a href="#激活" class="headerlink" title="激活"></a>激活</h2><p><a href="https://03k.org/kms.html" target="_blank" rel="noopener">KMS</a></p>
+<p>盗版可耻，有钱了还是要多多支持正版啊～</p>
+<h2 id="⭐️软件"><a href="#⭐️软件" class="headerlink" title="⭐️软件"></a>⭐️软件</h2><p>以下内容是重点～参考文章如下：<br><a href="https://amazing-apps.gitbook.io/windows-apps-that-amaze-us/zh-cn/summary" target="_blank" rel="noopener">SUMMARY - Windows Apps That Amaze Us</a><br><a href="https://github.com/Awesome-Windows/Awesome" target="_blank" rel="noopener">Awesome-Windows/Awesome: An awesome &amp; curated list of best applications and tools for Windows.</a></p>
+<p>新机必装</p>
+<ul>
+<li><p>Chrome - 浏览器，请不要用国产浏览器。替代开源：Chromium</p>
+</li>
+<li><p>火绒 - 国产良心杀毒软件</p>
+</li>
+<li><p>Bandizip - 免费好看易用无广告的压缩软件</p>
+</li>
+<li><p>PotPlayer - 免费好看易用无广告的视频播放软件</p>
+</li>
+<li><p>Snipaste / ShareX - 免费好看易用无广告的截图软件</p>
+</li>
+<li><p>Everything - 免费好看易用无广告效率极高的文件搜索软件</p>
+</li>
+<li><p>SpaceSniffer - 免费易用无广告的空间嗅探软件</p>
+</li>
+<li><p>SSR - 科学上网工具</p>
+<ul>
+<li>Electron SSR</li>
+<li>ClashX</li>
+<li>SSD/SSRR/V2RAY…</li>
+</ul>
+</li>
+<li><p>Typora - 免费好看易用无广告的Markdown软件</p>
+</li>
+<li><p>CCleaner - 系统清理软件（付费），请不要用360</p>
+</li>
+<li><p>Microsoft-TODO</p>
+</li>
+<li><p>Office Tool Plus - 管理Office</p>
+</li>
+<li><p>Listary - 类似SpotLight</p>
+</li>
+<li><p>RevokeChinaCerts - 移除一些不可信的证书</p>
+</li>
+<li><p>Adobe Acrobat DC</p>
+</li>
+<li><p>可选</p>
+<ul>
+<li>官方输入法调双拼的脚本（我用双拼，所以需要）</li>
+<li>WeChat</li>
+<li>TIM</li>
+<li>Clover - 资源管理器增强 (付费)</li>
+<li>Fences - 桌面整理 (付费)</li>
+<li>Wallpaper Engine - 动态壁纸 (付费)</li>
+<li>Proxifier</li>
+<li>TeamViewer (最好找个付费版)<ul>
+<li><a href="https://github.com/binbibi/XTeamLView" target="_blank" rel="noopener">binbibi/XTeamLView: 每次启动 Teamview 都生成不一样的 ID, 让 Teamview 不弹窗 疑似商业活动</a></li>
+</ul>
+</li>
+<li>坚果云 GoogleDrive OneDrive </li>
+<li>iMazing - iOS设备管理 (付费)</li>
+</ul>
+</li>
+<li><p>RescueTime - 时间记录</p>
+</li>
+<li><p>Dism++ - 系统高级设置</p>
+</li>
+<li><p>Calibre - 电子书</p>
+</li>
+<li><p>Recuva - 数据恢复(付费)</p>
+</li>
+<li><p>Defraggler - 硬盘碎片清理(付费)</p>
+</li>
+<li><p>FreeFileSync - 文件同步备份</p>
+</li>
+<li><p>qBittorrent - BT/PT下载</p>
+</li>
+</ul>
+<p>开发用</p>
+<ul>
+<li>VSCode</li>
+<li>MobaXTerm（听说官方Terminal就要出了，观望）</li>
+<li>Visual Studio</li>
+<li>cmder（命令行）</li>
+<li>WSL2 - Windows Subsystem for Linux</li>
+<li>系统沙盒（1904）</li>
+<li>chocolatey - brew on Windows</li>
+</ul>
+<p>硬件折腾</p>
+<ul>
+<li><p>AIDA64</p>
+</li>
+<li><p>HWInfo64</p>
+</li>
+<li><p>CPU-Z / GPU-Z</p>
+</li>
+<li><p>Disk Genius / 傲梅</p>
+</li>
+<li><p>CrystalDiskMark</p>
+</li>
+<li><p>CrystalDiskInfo</p>
+</li>
+<li><p>芯片无忧 + win32 disk imager / UltraISO / + Chip Genius</p>
+</li>
+<li><p>Rufus - USB 启动盘</p>
+</li>
+<li><p>WinToGo</p>
+</li>
+</ul>
+<p>一些没用过但看上去很不错的软件</p>
+<ul>
+<li>ACG 播放器</li>
+<li>小黄条 - 备忘</li>
+<li><ul>
+<li></li>
+<li>‘==’更新查看</li>
+</ul>
+</li>
+<li>QuickLook - 空格预览</li>
+<li>Ditto - 剪贴板管理</li>
+<li>GeekUninstaller / Iobit Uninstaller - 清理卸载残留</li>
+<li>ManicTime - 时间追踪</li>
+<li>PeaZip</li>
+<li>FPS Monitor</li>
+<li>MSI AfterBurner</li>
+<li>万彩办公大师</li>
+<li>ABBYY FineReader - OCR</li>
+<li>islide - PPT</li>
+<li>FastCopy-M - Fastcopy的进化版</li>
+<li>Honeyview - 看图</li>
+<li>ScreenToGif / GIFCam - 屏幕录制GIF</li>
+<li>字由 - 字体</li>
+<li>TrafficMonitor - 状态栏显示网速</li>
+<li>Directory Opus - 资源管理器多标签软件</li>
+<li>ditto - 剪切板</li>
+</ul>
+<p>游戏</p>
+<ul>
+<li>ENB</li>
+<li>ReShade</li>
+</ul>
+<p>游戏开发</p>
+<ul>
+<li>Unity</li>
+<li>Unreal Engine</li>
+</ul>
+
+    </div>
+
+    
+    
+    
+
+      <footer class="post-footer">
+          <div class="post-tags">
+              <a href="/tags/Tutorial/" rel="tag"># Tutorial</a>
+              <a href="/tags/%E4%B8%AD%E6%96%87/" rel="tag"># 中文</a>
+              <a href="/tags/Tech/" rel="tag"># Tech</a>
+          </div>
+
+        
+
+
+        
+    <div class="post-nav">
+      <div class="post-nav-item">
+    <a href="/2019-02-23-%E4%BA%BA%E9%97%B4%E6%B6%88%E5%A4%B1%E6%8C%87%E5%8D%97/" rel="prev" title="人间消失指南（20190223更新中）">
+      <i class="fa fa-chevron-left"></i> 人间消失指南（20190223更新中）
+    </a></div>
+      <div class="post-nav-item"></div>
+    </div>
+      </footer>
+    
+  </article>
+  
+  
+  
+
+  </div>
+
+
+          </div>
+          
+
+<script>
+  window.addEventListener('tabs:register', () => {
+    let activeClass = CONFIG.comments.activeClass;
+    if (CONFIG.comments.storage) {
+      activeClass = localStorage.getItem('comments_active') || activeClass;
+    }
+    if (activeClass) {
+      let activeTab = document.querySelector(`a[href="#comment-${activeClass}"]`);
+      if (activeTab) {
+        activeTab.click();
+      }
+    }
+  });
+  if (CONFIG.comments.storage) {
+    window.addEventListener('tabs:click', event => {
+      if (!event.target.matches('.tabs-comment .tab-content .tab-pane')) return;
+      let commentClass = event.target.classList[1];
+      localStorage.setItem('comments_active', commentClass);
+    });
+  }
+</script>
+
+        </div>
+          
+  
+  <div class="toggle sidebar-toggle">
+    <span class="toggle-line toggle-line-first"></span>
+    <span class="toggle-line toggle-line-middle"></span>
+    <span class="toggle-line toggle-line-last"></span>
+  </div>
+
+  <aside class="sidebar">
+    <div class="sidebar-inner">
+
+      <ul class="sidebar-nav motion-element">
+        <li class="sidebar-nav-toc">
+          Table of Contents
+        </li>
+        <li class="sidebar-nav-overview">
+          Overview
+        </li>
+      </ul>
+
+      <!--noindex-->
+      <div class="post-toc-wrap sidebar-panel">
+          <div class="post-toc motion-element"><ol class="nav"><li class="nav-item nav-level-2"><a class="nav-link" href="#安装"><span class="nav-number">1.</span> <span class="nav-text">安装</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#应用商店的安装"><span class="nav-number">1.1.</span> <span class="nav-text">应用商店的安装</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#激活"><span class="nav-number">2.</span> <span class="nav-text">激活</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#⭐️软件"><span class="nav-number">3.</span> <span class="nav-text">⭐️软件</span></a></li></ol></div>
+      </div>
+      <!--/noindex-->
+
+      <div class="site-overview-wrap sidebar-panel">
+        <div class="site-author motion-element" itemprop="author" itemscope itemtype="http://schema.org/Person">
+  <p class="site-author-name" itemprop="name">Immmortal</p>
+  <div class="site-description" itemprop="description"></div>
+</div>
+<div class="site-state-wrap motion-element">
+  <nav class="site-state">
+      <div class="site-state-item site-state-posts">
+          <a href="/archives/">
+        
+          <span class="site-state-item-count">9</span>
+          <span class="site-state-item-name">posts</span>
+        </a>
+      </div>
+      <div class="site-state-item site-state-categories">
+            <a href="/categories/">
+        <span class="site-state-item-count">9</span>
+        <span class="site-state-item-name">categories</span></a>
+      </div>
+      <div class="site-state-item site-state-tags">
+            <a href="/tags/">
+        <span class="site-state-item-count">12</span>
+        <span class="site-state-item-name">tags</span></a>
+      </div>
+  </nav>
+</div>
+
+
+
+      </div>
+
+    </div>
+  </aside>
+  <div id="sidebar-dimmer"></div>
+
+
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-inner">
+        
+
+<div class="copyright">
+  
+  &copy; 
+  <span itemprop="copyrightYear">2020</span>
+  <span class="with-love">
+    <i class="fa fa-user"></i>
+  </span>
+  <span class="author" itemprop="copyrightHolder">Immmortal</span>
+</div>
+  <div class="powered-by">Powered by <a href="https://hexo.io/" class="theme-link" rel="noopener" target="_blank">Hexo</a> v4.2.0
+  </div>
+  <span class="post-meta-divider">|</span>
+  <div class="theme-info">Theme – <a href="https://muse.theme-next.org/" class="theme-link" rel="noopener" target="_blank">NexT.Muse</a> v7.7.1
+  </div>
+
+        
+
+
+
+
+
+
+
+
+      </div>
+    </footer>
+  </div>
+
+  
+  <script src="/lib/anime.min.js"></script>
+  <script src="/lib/velocity/velocity.min.js"></script>
+  <script src="/lib/velocity/velocity.ui.min.js"></script>
+
+<script src="/js/utils.js"></script>
+
+<script src="/js/motion.js"></script>
+
+
+<script src="/js/schemes/muse.js"></script>
+
+
+<script src="/js/next-boot.js"></script>
+
+
+
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+  
+
+</body>
+</html>
