@@ -2,15 +2,20 @@
 title: CGI Project 2 - Ray Tracing Rendering
 date: 2018-12-18 20:20:45
 tags: 
-	- CG
+	- CGIVE
 	- Course
+	- English
 categories: 
-	- [Course, CG Course]
+	- [Course, CGIVE Course]
 ---
+
+This is the second project for PKU's [CGIVE](https://computergive.github.io/)(Computer Generated Imagery and Visual Effects) course.
 
 ## Project Name: 
 
 Ray Tracing Rendering
+
+<!-- more -->
 
 ## Project Target: 
 
@@ -320,7 +325,6 @@ class KDNode
 ```
 
 And the result is good. Scenes with nearly a million triangles is computed in less than one minute, much faster than the old O(n^2) algorithm.
-
 
 
 ## Task3 : Better and better

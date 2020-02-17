@@ -4,8 +4,12 @@ date: 2018-11-20 03:42:26
 tags: 
 - TODO
 ---
-# RSS
+
 下定决心整理自己的信息流。
+
+## Reference
+1. [Episode 23: Digital minimalistS 我把微信装回来了 - Byte.Coffee](https://pca.st/VC0F)
+2. [新闻实验室](https://w.qnmlgb.tech/authors/5ba86fff244d4e3075e89e71)
 
 ## Why
 目前我每天大概会看的：即刻、微博、Twitter、微信公众号、Telegram

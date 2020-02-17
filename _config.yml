@@ -151,7 +151,7 @@ theme_config:
   footer:
     # Specify the date when the site was setup.
     # If not defined, current year will be used.
-    #since: 2015
+    since: 2018
 
     # Icon between year and copyright info.
     icon:
@@ -247,7 +247,7 @@ theme_config:
   # Value after `||` delimeter is the name of FontAwesome icon. If icon (with or without delimeter) is not specified, globe icon will be loaded.
   social:
     GitHub: https://github.com/immmortal || github
-    E-Mail: mailto:leafye@pku.edu.cn || envelope
+    # E-Mail: mailto:leafye@pku.edu.cn || envelope
     #Google: https://plus.google.com/yourname || google
     #Twitter: https://twitter.com/yourname || twitter
     #FB Page: https://www.facebook.com/yourname || facebook
@@ -359,7 +359,7 @@ theme_config:
   # Automatically Excerpt. Not recommend.
   # Please use <!-- more --> in the post to control excerpt accurately.
   auto_excerpt:
-    enable: true
+    enable: false
     length: 150
 
   # Post meta display settings

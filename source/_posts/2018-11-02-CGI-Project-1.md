@@ -1,18 +1,21 @@
 ---
-title: CGI Project 1 - Virtual Camera Control with the Toric Space
+title: CGIVE Project 1 - Virtual Camera Control with the Toric Space
 tags:
-  - CG
+  - CGIVE
   - Course
+  - English
 categories:
-  - - Course
-    - CG Course
+	- [Course, CGIVE Course]
 date: 2018-11-02 20:20:45
 ---
 
+This is the first project for PKU's [CGIVE](https://computergive.github.io/)(Computer Generated Imagery and Visual Effects) course.
 
 ## Project Name: 
 
 Virtual Camera Control with the Toric Space: Towards a Visibility-aware approach
+
+<!-- more -->
 
 ## Project Target:
 
