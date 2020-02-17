@@ -38,7 +38,7 @@ mv dependencies_macos dependencies
 1. `Implicit dependency 'dependencies/lib/libHalf.dylib' not found, needed by target`
     Solution: You should check whether your `dependencies_macos` is downloaded from GitHub or from [repo in mitsuba official site](https://www.mitsuba-renderer.org/repos/dependencies_macos). The right source is from GitHub.
 
-1. Other errors like this one:
+2. Other errors like this one:
 
     ```bash
     clang: warning: no such sysroot directory: '/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.9.sdk' [-Wmissing-sysroot]

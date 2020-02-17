@@ -1,11 +1,12 @@
 ---
-title: CGI Course Homepage
+title: CGIVE Course Homepage
 date: 2018-09-21 15:49:00
 tags: 
-	- CGI
+	- CGIVE
 	- Course
+	- English
 categories: 
-	- [Course, CGI Course]
+	- [Course, CGIVE Course]
 
 ---
 

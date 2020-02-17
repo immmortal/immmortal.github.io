@@ -1,5 +1,5 @@
 ---
-title: CGI Project 2 - Ray Tracing Rendering
+title: CGIVE Project 2 - Ray Tracing Rendering
 date: 2018-12-18 20:20:45
 tags: 
 	- CGIVE
