@@ -18,8 +18,8 @@
   
   <entry>
     <title>How to compile Mitsuba on MacOS Mojave 10.14 - 在MacOS Mojave 10.14下如何编译Mitsuba</title>
-    <link href="https://immmortal.github.io/2019-04-22-Mitsuba-MacOS/"/>
-    <id>https://immmortal.github.io/2019-04-22-Mitsuba-MacOS/</id>
+    <link href="https://immmortal.github.io/Mitsuba-MacOS-Installation-Tutorial/"/>
+    <id>https://immmortal.github.io/Mitsuba-MacOS-Installation-Tutorial/</id>
     <published>2019-04-22T13:21:39.000Z</published>
     <updated>2020-02-17T12:19:24.629Z</updated>
     
@@ -50,8 +50,8 @@
   
   <entry>
     <title>CGIVE Project 2 - Ray Tracing Rendering</title>
-    <link href="https://immmortal.github.io/2018-12-18-CGI-Project-2/"/>
-    <id>https://immmortal.github.io/2018-12-18-CGI-Project-2/</id>
+    <link href="https://immmortal.github.io/CGIVE-Project-2/"/>
+    <id>https://immmortal.github.io/CGIVE-Project-2/</id>
     <published>2018-12-18T12:20:45.000Z</published>
     <updated>2020-02-17T12:14:45.780Z</updated>
     
@@ -80,8 +80,8 @@
   
   <entry>
     <title>CGIVE Project 1 - Virtual Camera Control with the Toric Space</title>
-    <link href="https://immmortal.github.io/2018-11-02-CGI-Project-1/"/>
-    <id>https://immmortal.github.io/2018-11-02-CGI-Project-1/</id>
+    <link href="https://immmortal.github.io/CGIVE-Project-1/"/>
+    <id>https://immmortal.github.io/CGIVE-Project-1/</id>
     <published>2018-11-02T12:20:45.000Z</published>
     <updated>2020-02-16T06:44:26.392Z</updated>
     
@@ -110,8 +110,8 @@
   
   <entry>
     <title>CGIVE Course Homepage</title>
-    <link href="https://immmortal.github.io/2018-09-21-CG-Homepage/"/>
-    <id>https://immmortal.github.io/2018-09-21-CG-Homepage/</id>
+    <link href="https://immmortal.github.io/CGIVE-Homepage/"/>
+    <id>https://immmortal.github.io/CGIVE-Homepage/</id>
     <published>2018-09-21T07:49:00.000Z</published>
     <updated>2019-05-06T11:40:23.000Z</updated>
     
@@ -120,35 +120,6 @@
     <summary type="html">
     
       &lt;p&gt;Hello! This is my personal homepage of PKU’s CGIVE course.&lt;/p&gt;
-    
-    </summary>
-    
-    
-      <category term="Course" scheme="https://immmortal.github.io/categories/Course/"/>
-    
-      <category term="CGIVE Course" scheme="https://immmortal.github.io/categories/Course/CGIVE-Course/"/>
-    
-    
-      <category term="CGIVE" scheme="https://immmortal.github.io/tags/CGIVE/"/>
-    
-      <category term="Course" scheme="https://immmortal.github.io/tags/Course/"/>
-    
-      <category term="English" scheme="https://immmortal.github.io/tags/English/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>CGIVE Course Homepage</title>
-    <link href="https://immmortal.github.io/2018-09-21-CGI-Course-Homepage/"/>
-    <id>https://immmortal.github.io/2018-09-21-CGI-Course-Homepage/</id>
-    <published>2018-09-21T07:49:00.000Z</published>
-    <updated>2020-02-17T12:15:07.421Z</updated>
-    
-    <content type="html"><![CDATA[<p>Hello! This is my personal homepage of PKU’s CGI course.</p><a id="more"></a><p>#Self Introduction<br>You can find it <a href="https://immmortal.github.io/about/">here</a>.</p><p>#My View of Graphics<br>As far as I am concerned, there is still a bright future to graphics. The main target of computer graphics is to use computers to create pleasing and realistic graphics. Yet till now, the target hasn’t been accomplished. Besides, real-time rendering still has a long way to go.  But hopefully, we can build a virtual ‘real world’ in the end with the use of AI, like what is depicted in <a href="https://movie.douban.com/subject/4920389/" target="_blank" rel="noopener"><em>Ready Player One</em></a>.</p><p>#Link to the rest projects</p><ol><li><a href="https://immmortal.github.io/2018/11/02/CGI-Project-1/">CGI Project 1 - Virtual Camera Control with the Toric Space | Immmortal’s Blog</a></li><li><a href="https://immmortal.github.io/2018/12/18/CGI-Project-2/">CGI Project 2 - Ray Tracing Rendering | Immmortal’s Blog</a></li></ol><p>#Links to interesting computer graphics and visual effects sites</p><ol><li><a href="https://zhuanlan.zhihu.com/behindthepixels" target="_blank" rel="noopener">Behind the Pixels - 知乎专栏</a></li><li><a href="https://zhuanlan.zhihu.com/graphicon" target="_blank" rel="noopener">GraphiCon 图形控</a></li><li><a href="https://www.youtube.com/user/houdini3d" target="_blank" rel="noopener">Houdini’s Youtube Page</a></li></ol><p>#Link to the CGI course homepage<br><a href="https://computergive.github.io/" target="_blank" rel="noopener">Computer Generated Imagery and Visual Effects</a></p>]]></content>
-    
-    <summary type="html">
-    
-      &lt;p&gt;Hello! This is my personal homepage of PKU’s CGI course.&lt;/p&gt;
     
     </summary>
     
