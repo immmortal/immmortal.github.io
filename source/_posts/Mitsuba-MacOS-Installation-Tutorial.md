@@ -1,5 +1,5 @@
 ---
-title: How to compile Mitsuba on MacOS Mojave 10.14 - 在MacOS Mojave 10.14下如何编译Mitsuba
+title: How to compile Mitsuba on MacOS Mojave 10.14
 date: 2019-04-22 21:21:39
 tags:
   - CG
