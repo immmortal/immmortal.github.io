@@ -1,0 +1,865 @@
+<!DOCTYPE html>
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+
+<html class="theme-next mist use-motion" lang="zh-Hans">
+<head>
+  <meta charset="UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=2"/>
+<meta name="theme-color" content="#222"/>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<link rel="stylesheet" href="/lib/font-awesome/css/font-awesome.min.css?v=4.6.2"/>
+
+<link rel="stylesheet" href="/css/main.css?v=6.7.0"/>
+
+
+  <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon-next.png?v=6.7.0">
+
+
+  <link rel="icon" type="image/png" sizes="32x32" href="/images/Favicon-32x32.png?v=6.7.0">
+
+
+  <link rel="icon" type="image/png" sizes="16x16" href="/images/Favicon-16x16.png?v=6.7.0">
+
+
+  <link rel="mask-icon" href="/images/logo.svg?v=6.7.0" color="#222">
+
+
+
+
+
+
+
+<script id="hexo.configurations">
+  var NexT = window.NexT || {};
+  var CONFIG = {
+    root: '/',
+    scheme: 'Mist',
+    version: '6.7.0',
+    sidebar: {"position":"right","display":"post","offset":12,"b2t":false,"scrollpercent":false,"onmobile":false},
+    fancybox: false,
+    fastclick: false,
+    lazyload: false,
+    tabs: true,
+    motion: {"enable":true,"async":false,"transition":{"post_block":"fadeIn","post_header":"slideDownIn","post_body":"slideDownIn","coll_header":"slideLeftIn","sidebar":"slideUpIn"}},
+    algolia: {
+      applicationID: '',
+      apiKey: '',
+      indexName: '',
+      hits: {"per_page":10},
+      labels: {"input_placeholder":"Search for Posts","hits_empty":"We didn't find any results for the search: ${query}","hits_stats":"${hits} results found in ${time} ms"}
+    }
+  };
+</script>
+
+
+  
+
+
+
+
+  <meta name="description" content="你好！我叫叶子博，目前21岁，浙江人，目前是个PKU的大三学生~ 学习方向：深度学习/游戏编程，正在做 Computer Vision - Emotion/AU 方面的本科生科研课题。 正式的CV在这里 兴趣：属于杂食动物，open to everything  游戏：杂食，偏爱FPS和独立游戏(Indie)  小学时期玩的游戏有CS、CF、CSOL、AVA（战地之王）……单机游戏启蒙作是 Cal">
+<meta property="og:type" content="website">
+<meta property="og:title" content="About Me">
+<meta property="og:url" content="https://immmortal.github.io/about/index.html">
+<meta property="og:site_name" content="Immmortal&#39;s Blog">
+<meta property="og:description" content="你好！我叫叶子博，目前21岁，浙江人，目前是个PKU的大三学生~ 学习方向：深度学习/游戏编程，正在做 Computer Vision - Emotion/AU 方面的本科生科研课题。 正式的CV在这里 兴趣：属于杂食动物，open to everything  游戏：杂食，偏爱FPS和独立游戏(Indie)  小学时期玩的游戏有CS、CF、CSOL、AVA（战地之王）……单机游戏启蒙作是 Cal">
+<meta property="og:locale" content="zh-Hans">
+<meta property="og:updated_time" content="2020-02-16T06:49:38.422Z">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="About Me">
+<meta name="twitter:description" content="你好！我叫叶子博，目前21岁，浙江人，目前是个PKU的大三学生~ 学习方向：深度学习/游戏编程，正在做 Computer Vision - Emotion/AU 方面的本科生科研课题。 正式的CV在这里 兴趣：属于杂食动物，open to everything  游戏：杂食，偏爱FPS和独立游戏(Indie)  小学时期玩的游戏有CS、CF、CSOL、AVA（战地之王）……单机游戏启蒙作是 Cal">
+
+
+
+
+
+
+  <link rel="canonical" href="https://immmortal.github.io/about/"/>
+
+
+
+<script id="page.configurations">
+  CONFIG.page = {
+    sidebar: "",
+  };
+</script>
+
+  <title>About Me | Immmortal's Blog</title>
+  
+
+
+
+
+
+
+  <script>
+    var _hmt = _hmt || [];
+    (function() {
+      var hm = document.createElement("script");
+      hm.src = "https://hm.baidu.com/hm.js?d1c5bb62879f43915577d9d632f569fc";
+      var s = document.getElementsByTagName("script")[0];
+      s.parentNode.insertBefore(hm, s);
+    })();
+  </script>
+
+
+
+
+
+
+
+  <noscript>
+  <style>
+  .use-motion .motion-element,
+  .use-motion .brand,
+  .use-motion .menu-item,
+  .sidebar-inner,
+  .use-motion .post-block,
+  .use-motion .pagination,
+  .use-motion .comments,
+  .use-motion .post-header,
+  .use-motion .post-body,
+  .use-motion .collection-title { opacity: initial; }
+
+  .use-motion .logo,
+  .use-motion .site-title,
+  .use-motion .site-subtitle {
+    opacity: initial;
+    top: initial;
+  }
+
+  .use-motion .logo-line-before i { left: initial; }
+  .use-motion .logo-line-after i { right: initial; }
+  </style>
+</noscript>
+
+</head>
+
+<body itemscope itemtype="http://schema.org/WebPage" lang="zh-Hans">
+
+  
+  
+    
+  
+
+  <div class="container sidebar-position-right page-post-detail">
+    <div class="headband"></div>
+
+    <header id="header" class="header" itemscope itemtype="http://schema.org/WPHeader">
+      <div class="header-inner"><div class="site-brand-wrapper">
+  <div class="site-meta">
+    
+
+    <div class="custom-logo-site-title">
+      <a href="/" class="brand" rel="start">
+        <span class="logo-line-before"><i></i></span>
+        <span class="site-title">Immmortal's Blog</span>
+        <span class="logo-line-after"><i></i></span>
+      </a>
+    </div>
+    
+    
+  </div>
+
+  <div class="site-nav-toggle">
+    <button aria-label="Toggle navigation bar">
+      <span class="btn-bar"></span>
+      <span class="btn-bar"></span>
+      <span class="btn-bar"></span>
+    </button>
+  </div>
+</div>
+
+
+
+<nav class="site-nav">
+  
+    <ul id="menu" class="menu">
+      
+        
+        
+        
+          
+          <li class="menu-item menu-item-home">
+
+    
+    
+    
+      
+    
+
+    
+
+    <a href="/" rel="section"><i class="menu-item-icon fa fa-fw fa-home"></i> <br/>Home</a>
+
+  </li>
+        
+        
+        
+          
+          <li class="menu-item menu-item-about menu-item-active">
+
+    
+    
+    
+      
+    
+
+    
+
+    <a href="/about/" rel="section"><i class="menu-item-icon fa fa-fw fa-user"></i> <br/>About</a>
+
+  </li>
+        
+        
+        
+          
+          <li class="menu-item menu-item-tags">
+
+    
+    
+    
+      
+    
+
+    
+
+    <a href="/tags/" rel="section"><i class="menu-item-icon fa fa-fw fa-tags"></i> <br/>Tags</a>
+
+  </li>
+        
+        
+        
+          
+          <li class="menu-item menu-item-categories">
+
+    
+    
+    
+      
+    
+
+    
+
+    <a href="/categories/" rel="section"><i class="menu-item-icon fa fa-fw fa-th"></i> <br/>Categories</a>
+
+  </li>
+        
+        
+        
+          
+          <li class="menu-item menu-item-archives">
+
+    
+    
+    
+      
+    
+
+    
+
+    <a href="/archives/" rel="section"><i class="menu-item-icon fa fa-fw fa-archive"></i> <br/>Archives</a>
+
+  </li>
+
+      
+      
+    </ul>
+  
+
+  
+    
+
+    
+    
+      
+      
+    
+      
+      
+    
+      
+      
+    
+      
+      
+    
+      
+      
+    
+    
+
+  
+
+
+  
+
+  
+</nav>
+
+
+
+  
+
+
+
+</div>
+    </header>
+
+    
+
+
+    <main id="main" class="main">
+      <div class="main-inner">
+        <div class="content-wrap">
+          
+          <div id="content" class="content">
+            
+
+  <div id="posts" class="posts-expand">
+    
+    
+    
+    <div class="post-block page">
+      <header class="post-header">
+
+<h1 class="post-title" itemprop="name headline">About Me
+
+</h1>
+
+<div class="post-meta">
+  
+  
+
+
+
+</div>
+
+</header>
+
+      
+      
+      
+      <div class="post-body">
+        
+        
+          <p>你好！我叫叶子博，目前21岁，浙江人，目前是个PKU的大三学生~</p>
+<p>学习方向：深度学习/游戏编程，正在做 Computer Vision - Emotion/AU 方面的本科生科研课题。</p>
+<p><strong>正式的CV在<a href="https://github.com/Immmortal/CV/raw/master/CV.pdf" target="_blank" rel="noopener">这里</a></strong></p>
+<p>兴趣：属于杂食动物，open to everything</p>
+<ul>
+<li><p>游戏：杂食，偏爱FPS和独立游戏(Indie)</p>
+<ul>
+<li>小学时期玩的游戏有CS、CF、CSOL、AVA（战地之王）……单机游戏启蒙作是 <strong>Call of Duty: Modern Warfare</strong>（COD4），后来也陆陆续续通了COD的现代战争三部曲和黑色行动三部曲。GTA系列。</li>
+<li>上了大学之后，玩到的游戏更多，并且更为多样了，具体内容可能会写一篇或者一系列的文章来记录。大二寒假与同学合买了一台Nintendo Switch，并于2018年9-10月肝完《塞尔达传说：旷野之息》。大二暑假与同学合买了一台 PS4 Pro，最近玩完<code>Persona 5</code>、<code>Detroit: Become Human</code>，正在玩<code>Steep</code>和<code>Red Dead: RedemptionⅡ</code>。总的来说，基本什么游戏都会玩，毕竟以后可能从事游戏相关的工作，多涉猎应该可以带来帮助<del>(美其名曰)</del></li>
+</ul>
+</li>
+<li><p>音乐：初中开始有自己的爱好，最初比较爱听欧美流行，<code>Lady GaGa</code>、<code>Maroon 5</code>、<code>Imagine Dragons</code>是一直喜欢的歌手/乐队，2018年寒假去听了人生第一次现场演唱会——Imagine Dragons上海演唱会，其间还有一段有趣的小插曲。除此之外，对<code>电子音乐</code>、<code>ACG音乐</code>、<code>纯音乐</code>有所涉猎，听到<code>Bjork</code>的<em>All is full of love</em>则是个人在非主流音乐的探索之路上的一个值得纪念的节点。</p>
+</li>
+<li><p>电影：杂食。看了很多，真要全写下来可能会要命。上过戴锦华老师的《影片精读》，从此尝试用更专业的眼光看待影片。</p>
+</li>
+<li><p>美剧：杂食。看过的大致有《西部世界》、《风骚律师》、《黑镜》、《绝命毒师》、《黑客军团》、《瑞克与莫蒂》、《硅谷》、《IT狂人》(英剧)、《纸牌屋》，剩下的想到了再补充吧。</p>
+</li>
+<li><p>电脑硬件：高中毕业后配了一台属于自己的电脑，主要配置是E3-1230V5+16G DDR4+GTX1070，满足了从初中开始看《电脑爱好者》、《电脑报》以来一直的心愿。而这台主机在2018年5月惨遭卖身，被换成了MacBook Pro 15’ Late 2016。DIY过一块4K显示器，折腾过Hackintosh，刷过n次斐讯K3路由器的固件，刷过n次安卓手机的系统，“生命不息，折腾不止”可能会是我一生的写照……</p>
+</li>
+</ul>
+<p>技能：</p>
+<ul>
+<li>C/C++(计算概论、数据结构与算法等课程学习)：大概处于理解各种概念，而已经渐渐忘了如何实现的阶段</li>
+<li>Python：自学，由于深度学习的需求，以及对语言本身的喜爱，正在逐渐精通的路上。</li>
+<li>JavaScript、数据可视化：自学，有上过数据可视化的课程。</li>
+<li>图形学：在《CGI》这门课上大致了解，准备深入学习，以后可能从事相关工作。</li>
+<li>Unity+C#：2018年7月参加网易组织的教育游戏训练营的过程中自学，不甚系统但够用。</li>
+<li>修(拆)手机、修(拆)电脑</li>
+<li>装系统，维护、优化系统、软件推荐</li>
+<li>推荐购买电脑(笔记本电脑/台式电脑的各类部件)/手机</li>
+</ul>
+<p>TODO(天坑)：</p>
+<ul>
+<li>Unreal Engine</li>
+<li>Java、Go</li>
+</ul>
+<h1 id="About-this-website"><a href="#About-this-website" class="headerlink" title="About this website"></a>About this website</h1><p>其实之前也用过 Hexo 搭建博客，但是当时建立在主要用作科学上网服务的 Linode 服务器上。于是，在服务器 IP 被墙后，我就删了那个服务器，于是我的第一个私人博客就……</p>
+<p>这次，因<code>计算机影视特效技术</code>这门课程要求建立个人主页，借此契机，同时吸取之前建站的教训，我决定将个人网站建在GitHub上，想来应该不会重蹈覆辙。</p>
+<p>本站使用一个著名的开源静态博客框架<code>Hexo</code>搭建，并且使用了一个国人编写的开源主题<code>Next</code>，经过了一些 Hack 之后，已经变得有模有样了。</p>
+<p>但是，一个博客最重要的还是内容。从此以后，我要让这个博客慢慢充实起来。</p>
+<h1 id="Contact"><a href="#Contact" class="headerlink" title="Contact"></a>Contact</h1><p>联系我的方式有很多，下面两种方式可以比较迅速地找到我：<br>E-mail: <a href="mailto:leafye@pku.edu.cn" target="_blank" rel="noopener">leafye@pku.edu.cn</a><br>WeChat: ye_zibo</p>
+
+        
+      </div>
+      
+      
+      
+    </div>
+    
+
+
+
+    
+    
+    
+  </div>
+
+
+          </div>
+          
+
+  
+    <div class="comments" id="comments">
+      <div id="disqus_thread">
+        <noscript>Please enable JavaScript to view the comments powered by Disqus.</noscript>
+      </div>
+    </div>
+
+  
+
+
+
+        </div>
+        
+          
+  
+  <div class="sidebar-toggle">
+    <div class="sidebar-toggle-line-wrap">
+      <span class="sidebar-toggle-line sidebar-toggle-line-first"></span>
+      <span class="sidebar-toggle-line sidebar-toggle-line-middle"></span>
+      <span class="sidebar-toggle-line sidebar-toggle-line-last"></span>
+    </div>
+  </div>
+
+  <aside id="sidebar" class="sidebar">
+    
+    <div class="sidebar-inner">
+
+      
+
+      
+        <ul class="sidebar-nav motion-element">
+          <li class="sidebar-nav-toc sidebar-nav-active" data-target="post-toc-wrap">
+            Table of Contents
+          </li>
+          <li class="sidebar-nav-overview" data-target="site-overview-wrap">
+            Overview
+          </li>
+        </ul>
+      
+
+      <div class="site-overview-wrap sidebar-panel">
+        <div class="site-overview">
+          <div class="site-author motion-element" itemprop="author" itemscope itemtype="http://schema.org/Person">
+            
+              <img class="site-author-image" itemprop="image"
+                src="/images/avatar.jpg"
+                alt="Immmortal"/>
+            
+              <p class="site-author-name" itemprop="name">Immmortal</p>
+              <p class="site-description motion-element" itemprop="description"></p>
+          </div>
+
+          
+            <nav class="site-state motion-element">
+              
+                <div class="site-state-item site-state-posts">
+                
+                  <a href="/archives/">
+                
+                    <span class="site-state-item-count">9</span>
+                    <span class="site-state-item-name">posts</span>
+                  </a>
+                </div>
+              
+
+              
+                
+                
+                <div class="site-state-item site-state-categories">
+                  <a href="/categories/index.html">
+                    
+                    
+                      
+                    
+                      
+                    
+                      
+                    
+                      
+                    
+                      
+                    
+                      
+                    
+                      
+                    
+                      
+                    
+                      
+                    
+                      
+                    
+                    <span class="site-state-item-count">9</span>
+                    <span class="site-state-item-name">categories</span>
+                  </a>
+                </div>
+              
+
+              
+                
+                
+                <div class="site-state-item site-state-tags">
+                  <a href="/tags/index.html">
+                    
+                    
+                      
+                    
+                      
+                    
+                      
+                    
+                      
+                    
+                      
+                    
+                      
+                    
+                      
+                    
+                      
+                    
+                      
+                    
+                      
+                    
+                      
+                    
+                      
+                    
+                      
+                    
+                      
+                    
+                      
+                    
+                    <span class="site-state-item-count">12</span>
+                    <span class="site-state-item-name">tags</span>
+                  </a>
+                </div>
+              
+            </nav>
+          
+
+          
+
+          
+            <div class="links-of-author motion-element">
+              
+                <span class="links-of-author-item">
+                  
+                  
+                    
+                  
+                  
+                    
+                  
+                  <a href="https://github.com/immmortal" title="GitHub &rarr; https://github.com/immmortal" rel="noopener" target="_blank"><i class="fa fa-fw fa-github"></i>GitHub</a>
+                </span>
+              
+                <span class="links-of-author-item">
+                  
+                  
+                    
+                  
+                  
+                    
+                  
+                  <a href="mailto:leafye@pku.edu.cn" title="E-Mail &rarr; mailto:leafye@pku.edu.cn" rel="noopener" target="_blank"><i class="fa fa-fw fa-envelope"></i>E-Mail</a>
+                </span>
+              
+            </div>
+          
+
+          
+
+          
+          
+
+          
+            
+          
+          
+
+        </div>
+      </div>
+
+      
+      <!--noindex-->
+        <div class="post-toc-wrap motion-element sidebar-panel sidebar-panel-active">
+          <div class="post-toc">
+
+            
+            
+            
+            
+
+            
+              <div class="post-toc-content"><ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link" href="#About-this-website"><span class="nav-number">1.</span> <span class="nav-text">About this website</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#Contact"><span class="nav-number">2.</span> <span class="nav-text">Contact</span></a></li></ol></div>
+            
+
+          </div>
+        </div>
+      <!--/noindex-->
+      
+
+      
+
+    </div>
+  </aside>
+
+
+        
+      </div>
+    </main>
+
+    <footer id="footer" class="footer">
+      <div class="footer-inner">
+        <div class="copyright">&copy; <span itemprop="copyrightYear">2020</span>
+  <span class="with-love" id="animate">
+    <i class="fa fa-heart"></i>
+  </span>
+  <span class="author" itemprop="copyrightHolder">Immmortal</span>
+
+  
+
+  
+</div>
+
+
+
+
+
+
+
+
+
+        
+<div class="busuanzi-count">
+  <script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+
+  
+    <span class="site-uv" title="Total Visitors">
+      <i class="fa fa-user"></i>
+      <span class="busuanzi-value" id="busuanzi_value_site_uv"></span>
+    </span>
+  
+
+  
+    <span class="site-pv" title="Total Views">
+      <i class="fa fa-eye"></i>
+      <span class="busuanzi-value" id="busuanzi_value_site_pv"></span>
+    </span>
+  
+</div>
+
+
+
+
+
+
+
+
+
+        
+      </div>
+    </footer>
+
+    
+      <div class="back-to-top">
+        <i class="fa fa-arrow-up"></i>
+        
+      </div>
+    
+
+    
+
+    
+
+    
+  </div>
+
+  
+
+<script>
+  if (Object.prototype.toString.call(window.Promise) !== '[object Function]') {
+    window.Promise = null;
+  }
+</script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+  <script src="/lib/jquery/index.js?v=2.1.3"></script>
+
+  
+  <script src="/lib/velocity/velocity.min.js?v=1.2.1"></script>
+
+  
+  <script src="/lib/velocity/velocity.ui.min.js?v=1.2.1"></script>
+
+
+  
+
+
+  <script src="/js/src/utils.js?v=6.7.0"></script>
+
+  <script src="/js/src/motion.js?v=6.7.0"></script>
+
+
+
+  
+  
+
+  
+  <script src="/js/src/scrollspy.js?v=6.7.0"></script>
+<script src="/js/src/post-details.js?v=6.7.0"></script>
+
+
+
+  
+
+
+  <script src="/js/src/bootstrap.js?v=6.7.0"></script>
+
+
+
+  
+
+  
+    <script id="dsq-count-scr" src="https://immmortal-github-io.disqus.com/count.js" async></script>
+  
+
+  
+    <script>
+      var disqus_config = function () {
+        this.page.url = "https://immmortal.github.io/about/index.html";
+        this.page.identifier = "about/index.html";
+        this.page.title = 'About Me';
+        };
+      function loadComments () {
+        var d = document, s = d.createElement('script');
+        s.src = 'https://immmortal-github-io.disqus.com/embed.js';
+        s.setAttribute('data-timestamp', '' + +new Date());
+        (d.head || d.body).appendChild(s);
+      }
+      
+        loadComments();
+      
+    </script>
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+</body>
+</html>
